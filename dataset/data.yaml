@@ -1,0 +1,24 @@
+# Ultralytics YOLOv8 Dataset Configuration
+path: ../dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 16
+names:
+  0: lion
+  1: tiger
+  2: leopard
+  3: cheetah
+  4: wolf
+  5: bear
+  6: crocodile
+  7: elephant
+  8: giraffe
+  9: zebra
+  10: deer
+  11: cow
+  12: horse
+  13: sheep
+  14: dog
+  15: cat

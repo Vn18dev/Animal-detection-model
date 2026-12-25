@@ -1,0 +1,46 @@
+app:
+  name: "Animal Detection System"
+  version: "1.0.0"
+  window_size: "1280x820"
+
+model:
+  trained_weights: "models/trained/best.pt"
+  pretrained_weights: "models/pretrained/yolov8n.pt"
+  fallback_model: "yolov8n.pt"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  image_size: 640
+  device: "auto"  # "auto", "cpu", "cuda", "0"
+
+training:
+  epochs: 50
+  batch_size: 16
+  image_size: 640
+  learning_rate: 0.01
+  patience: 15
+  workers: 4
+  project_dir: "models/checkpoints"
+  run_name: "animal_yolov8"
+  data_yaml: "dataset/data.yaml"
+
+detection:
+  filter_non_animals: true
+  show_confidence: true
+  show_diet_badge: true
+  carnivore_box_color_bgr: [0, 0, 255]      # Red in BGR
+  herbivore_box_color_bgr: [60, 180, 75]    # Green in BGR
+  omnivore_box_color_bgr: [0, 165, 255]     # Orange/Amber in BGR
+  unknown_box_color_bgr: [200, 200, 50]     # Teal in BGR
+  box_thickness: 3
+  font_scale: 0.6
+
+notifications:
+  popup_on_carnivore: true
+  popup_when_zero: false
+  sound_alert: false
+
+paths:
+  output_images: "outputs/images"
+  output_videos: "outputs/videos"
+  output_reports: "outputs/reports"
+  animal_classes_config: "config/animal_classes.yaml"

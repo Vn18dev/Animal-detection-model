@@ -1,0 +1,149 @@
+# Animal species metadata and dietary classification
+# Used by AnimalClassifier, CarnivoreDetector, and BoundingBox renderer.
+
+species:
+  lion:
+    diet: carnivore
+    scientific_name: "Panthera leo"
+    danger_level: high
+    description: "Large social felid native to Africa and India."
+  tiger:
+    diet: carnivore
+    scientific_name: "Panthera tigris"
+    danger_level: high
+    description: "Apex predator and largest extant cat species."
+  leopard:
+    diet: carnivore
+    scientific_name: "Panthera pardus"
+    danger_level: high
+    description: "Solitary big cat known for climbing and stealth."
+  cheetah:
+    diet: carnivore
+    scientific_name: "Acinonyx jubatus"
+    danger_level: medium
+    description: "Fastest land mammal."
+  jaguar:
+    diet: carnivore
+    scientific_name: "Panthera onca"
+    danger_level: high
+    description: "Large felid native to the Americas."
+  wolf:
+    diet: carnivore
+    scientific_name: "Canis lupus"
+    danger_level: high
+    description: "Pack-hunting canid."
+  fox:
+    diet: omnivore
+    scientific_name: "Vulpes vulpes"
+    danger_level: low
+    description: "Small adaptable canid."
+  hyena:
+    diet: carnivore
+    scientific_name: "Crocuta crocuta"
+    danger_level: high
+    description: "Carnivorous mammal native to Africa."
+  crocodile:
+    diet: carnivore
+    scientific_name: "Crocodylus niloticus"
+    danger_level: high
+    description: "Large semi-aquatic predatory reptile."
+  bear:
+    diet: carnivore
+    scientific_name: "Ursus arctos"
+    danger_level: high
+    description: "Large ursid; flagged as carnivore for wildlife safety."
+  eagle:
+    diet: carnivore
+    scientific_name: "Aquila chrysaetos"
+    danger_level: medium
+    description: "Large bird of prey."
+  snake:
+    diet: carnivore
+    scientific_name: "Serpentes"
+    danger_level: high
+    description: "Carnivorous elongated reptile."
+  cat:
+    diet: carnivore
+    scientific_name: "Felis catus"
+    danger_level: low
+    description: "Obligate carnivore domestic/feral felid."
+  dog:
+    diet: omnivore
+    scientific_name: "Canis lupus familiaris"
+    danger_level: low
+    description: "Domesticated canid."
+  bird:
+    diet: omnivore
+    scientific_name: "Aves"
+    danger_level: low
+    description: "Avian species."
+  horse:
+    diet: herbivore
+    scientific_name: "Equus caballus"
+    danger_level: low
+    description: "Domesticated equine herbivore."
+  sheep:
+    diet: herbivore
+    scientific_name: "Ovis aries"
+    danger_level: low
+    description: "Grazing ruminant mammal."
+  cow:
+    diet: herbivore
+    scientific_name: "Bos taurus"
+    danger_level: low
+    description: "Domesticated bovine herbivore."
+  elephant:
+    diet: herbivore
+    scientific_name: "Loxodonta africana"
+    danger_level: medium
+    description: "Largest terrestrial herbivore."
+  zebra:
+    diet: herbivore
+    scientific_name: "Equus quagga"
+    danger_level: low
+    description: "Striped African equine herbivore."
+  giraffe:
+    diet: herbivore
+    scientific_name: "Giraffa camelopardalis"
+    danger_level: low
+    description: "Tallest living terrestrial herbivore."
+  deer:
+    diet: herbivore
+    scientific_name: "Cervidae"
+    danger_level: low
+    description: "Hoofed ruminant herbivore."
+  monkey:
+    diet: omnivore
+    scientific_name: "Simiiformes"
+    danger_level: low
+    description: "Primate species."
+  rhino:
+    diet: herbivore
+    scientific_name: "Rhinocerotidae"
+    danger_level: medium
+    description: "Large armored herbivore."
+  hippo:
+    diet: herbivore
+    scientific_name: "Hippopotamus amphibius"
+    danger_level: medium
+    description: "Large semi-aquatic herbivore."
+
+aliases:
+  grizzly: bear
+  polar bear: bear
+  brown bear: bear
+  cougar: leopard
+  puma: leopard
+  panther: leopard
+  domestic cat: cat
+  kitty: cat
+  puppy: dog
+  cattle: cow
+  bull: cow
+  stag: deer
+  buck: deer
+  alligator: crocodile
+  hawk: eagle
+  falcon: eagle
+  owl: bird
+  parrot: bird

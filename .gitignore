@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Model weights & large datasets
+models/checkpoints/*.pt
+models/pretrained/*.pt
+models/trained/*.pt
+!models/trained/.gitkeep
+!models/pretrained/.gitkeep
+!models/checkpoints/.gitkeep
+
+dataset/images/train/*
+dataset/images/val/*
+dataset/images/test/*
+dataset/labels/train/*
+dataset/labels/val/*
+dataset/labels/test/*
+!dataset/**/.gitkeep
+
+# Outputs
+outputs/images/*
+outputs/videos/*
+outputs/reports/*
+!outputs/**/.gitkeep
+runs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
