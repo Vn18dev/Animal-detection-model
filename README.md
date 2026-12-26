@@ -1,5 +1,5 @@
 
-# 🐾 Animal Detection and Classification System
+# Animal Detection and Classification System
 
 An AI-powered animal detection and classification system capable of identifying multiple animal species in images and videos using deep learning and computer vision. The system detects animals, classifies them according to their species, highlights carnivorous animals with **red bounding boxes**, and displays popup alerts indicating the number of carnivores detected.
 
