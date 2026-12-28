@@ -268,10 +268,20 @@ models/trained/best.pt
 ### Step 5: Run the Application
 
 ```bash
-streamlit run gui/app.py
+streamlit run streamlit_app.py
 ```
 
 The application will launch in your default browser.
+
+### Deploy on Streamlit Community Cloud
+
+1. Push this project to a GitHub repository.
+2. Create a new app in [Streamlit Community Cloud](https://share.streamlit.io/).
+3. Select the repository and branch, and set the main file path to `streamlit_app.py`.
+4. Confirm that the model weights are available in the repository. The app prefers
+   `models/trained/best.pt` and otherwise uses the included `yolov8n.pt` fallback.
+
+Community Cloud installs the Python dependencies from `requirements.txt`.
 
 ---
 
